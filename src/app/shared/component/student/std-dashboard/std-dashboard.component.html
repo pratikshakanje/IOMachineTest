@@ -1,0 +1,18 @@
+<h2 class="text-center bg-dark text-white py-2">STUDENT CRUD</h2>
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-md-4">
+            <app-std-form 
+            (emitNewStd)="onAddStd($event)"
+            [onSelectEdit]="selectedStd"
+            (emitUpdatestd)="onUpdateStd($event)"
+            ></app-std-form>
+        </div>
+        <div class="col-md-8">
+            <app-std-table 
+            [stdData]="stdArr"
+            (emitEditStd)="onEditStd($event)"
+            (emitDeleteStd)="onDeleteStd($event)"></app-std-table>
+        </div>
+    </div>
+</div>

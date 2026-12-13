@@ -1,0 +1,12 @@
+<div class="card h-100">
+    <div class="card-header bg-dark text-white">{{postArr.title}}</div>
+    <div class="card-body">{{postArr.body}}</div>
+    <div class="card-footer bg-dark text-white d-flex justify-content-between">
+        <button (click)="onEditPost(postArr)" mat-mini-fab color="primary">
+            <mat-icon>edit</mat-icon>
+        </button>
+        <button (click)="onDeletePost(postArr.id)" mat-mini-fab color="warn">
+            <mat-icon>delete</mat-icon>
+        </button>
+    </div>
+</div>
